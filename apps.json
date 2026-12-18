@@ -1,3 +1,16 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "id": "tvbox",
+      "name": "TVBox",
+      "packageName": "com.github.tvbox.osc.jun",
+      "versionName": "20261111-1518",
+      "versionCode": 1,
+      "tag": "app-tvbox-1",
+      "assetName": "TVBox_q215613905_20261111-1518-java.apk",
+      "size": 33313736,
+      "sha256": "07bf47dff8e23312876eb02b0ca112ee66664bd0c9fb7f2a7313d5ec03e634be",
+      "notes": "TVBox 车机版"
+    }
+  ]
 }
